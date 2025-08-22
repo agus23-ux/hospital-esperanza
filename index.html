@@ -1,0 +1,65 @@
+<html>
+<head>
+  <title>Hospital "La última esperanza"</title>
+</head>
+<body style="background-color:#f0f0f0; font-family:Arial, sans-serif;">
+
+  <h1 style="text-align:center;"><strong>Hospital "La última esperanza"</strong></h1>
+
+  <h3 style="text-align:center;">
+    Bienvenido al hospital <strong><u>"La última esperanza"</u></strong>, aquí nos importa tu salud y bienestar.
+    Para hacer una reservación, por favor llena el siguiente formulario.
+  </h3>
+
+  <center>
+    <img src="https://cdn-icons-png.flaticon.com/512/2966/2966327.png" width="120">
+  </center>
+
+  <br><hr><br>
+
+  <h2 style="text-align:center;">Horario de Atención</h2>
+  <table border="1" align="center" cellpadding="8" cellspacing="0" style="background:white;">
+    <tr style="background:#1e3c72; color:white;">
+      <th>Día</th>
+      <th>Horario</th>
+    </tr>
+    <tr><td>Lunes - Viernes</td><td>08:00 AM - 06:00 PM</td></tr>
+    <tr><td>Sábado</td><td>08:00 AM - 12:00 PM</td></tr>
+    <tr><td>Domingo</td><td>Cerrado</td></tr>
+  </table>
+
+  <h3 style="text-align:center; color:red;">Teléfonos de Emergencia: 1234-5678 / 8765-4321</h3>
+
+  <br><hr><br>
+
+  <form action="#" method="post" style="max-width:700px; margin:0 auto;">
+    <h2 style="color:#1e3c72;"><strong>RESERVACIONES</strong></h2>
+
+    <label>Nombre:</label><br>
+    <input type="text" name="nombre" placeholder="Ingrese su nombre" required style="width:100%; padding:8px;"><br><br>
+
+    <label>Dirección:</label><br>
+    <input type="text" name="direccion" placeholder="Ingrese su dirección" required style="width:100%; padding:8px;"><br><br>
+
+    <label>Teléfono:</label><br>
+    <input type="tel" name="telefono" placeholder="Ingrese su teléfono" required style="width:100%; padding:8px;"><br><br>
+
+    <label>Correo electrónico:</label><br>
+    <input type="email" name="correo" placeholder="ejemplo@correo.com" required style="width:100%; padding:8px;"><br><br>
+
+    <label>Tipo de consulta:</label><br>
+    <select name="tipo_consulta" required style="width:100%; padding:8px;">
+      <option value="" disabled selected>Seleccione una opción</option>
+      <option>Consulta de rutina</option>
+      <option>Emergencia</option>
+      <option>Exámenes médicos</option>
+      <option>Rayos X</option>
+      <option>Ultrasonido</option>
+    </select><br><br>
+
+    <button type="submit" style="padding:10px 16px;">Reservar cita</button>
+    <button type="reset" style="padding:10px 16px; margin-left:8px;">Limpiar</button>
+  </form>
+
+</body>
+</html>
